@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
-import { ModificarJuego } from "./ModificarJuego";
-import { BuscarJuego } from "./BuscarJuego";
+import { ModificarJuego } from './ModificarJuego';
+import { BuscarJuego } from './BuscarJuego';
 import { Button, Form, Col, Row } from "react-bootstrap";
 
 
